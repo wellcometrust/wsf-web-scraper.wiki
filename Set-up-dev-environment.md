@@ -8,6 +8,7 @@ First, If you're on Wellcome wifi, you may want to setup your proxies:
 
 
 Then run:
+
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 [Full instructions on https://brew.sh/](https://brew.sh/)
