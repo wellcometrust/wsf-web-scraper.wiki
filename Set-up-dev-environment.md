@@ -37,7 +37,7 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy textract
+    pip install scrapy textract pybloom
     Or alternatively install from requirements
     pip install -r requirements.txt
 
@@ -69,7 +69,7 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy textract
+    pip install scrapy textract pybloom
     Or alternatively install from requirements
     pip install -r requirements.txt
 
