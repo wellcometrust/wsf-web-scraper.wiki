@@ -18,9 +18,6 @@ Then run:
 Python 3, textract dependencies, pip et virtualenv:
 
     brew install python3
-    brew install caskroom/cask/brew-cask
-    brew cask install xquartz
-    brew install poppler antiword unrtf tesseract swig
     pip install virtualenv
 
 ### 3. Clone the project
@@ -37,7 +34,7 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy textract pybloom
+    pip install scrapy pdfminer.six pybloom_live
     Or alternatively install from requirements
     pip install -r requirements.txt
 
@@ -52,7 +49,7 @@ First, If you're on Wellcome wifi, you may want to setup your proxies:
 
 Python 3, textract dependencies, pip et virtualenv:
 
-    sudo apt-get install python-dev libxml2-dev libxslt1-dev antiword unrtf poppler-utils pstotext tesseract-ocr flac ffmpeg lame libmad0 libsox-fmt-mp3 sox libjpeg-dev swig python-virtualenv python-pip
+    sudo apt-get install python3 python3-dev gcc python-pip
     pip install virtualenv
 
 ### 2. Clone the project
@@ -69,11 +66,11 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy textract pybloom
+    pip install scrapy pdfminer.six pybloom_live
     Or alternatively install from requirements
     pip install -r requirements.txt
 
 
-### More details about Scrapy and Textract installation can be found here:
+### More details about Scrapy and PDFMiner installation can be found here:
 * [Scrapy](https://docs.scrapy.org/en/latest/intro/install.html)
-* [Textract](http://textract.readthedocs.io/en/stable/installation.html)
+* [PDFMiner](https://euske.github.io/pdfminer/)
