@@ -14,7 +14,8 @@ The project actually have two working spiders:
     scrapy crawl [name]
 
     (e.g. scrapy crawl who_iris)
-    If settings are in their initial state, this will output a json file in the results folder.
+
+If settings are in their initial state, this will output a json file in the results folder.
 
 ### Changing the settings inline:
   
