@@ -34,7 +34,7 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy pdfminer.six pybloom_live
+    pip install scrapy pdfminer.six pybloom_live requests
     Or alternatively install from requirements
     pip install -r requirements.txt
 
@@ -66,7 +66,7 @@ Creating and activating a virtualenv:
 
 Textract and Scrappy:
 
-    pip install scrapy pdfminer.six pybloom_live
+    pip install scrapy pdfminer.six pybloom_live requests
     Or alternatively install from requirements
     pip install -r requirements.txt
 
