@@ -24,6 +24,8 @@ Python 3, textract dependencies, pip et virtualenv:
 
     git clone git@github.com:wellcometrust/wsf-web-scrapper.git
     cd wsf-web-scrapper
+    # Switching into the dev branch if set up is for dev purposes
+    git checkout dev
 
 ### 4. Creating a virtualenv with our dependencies
 
@@ -56,6 +58,8 @@ Python 3, textract dependencies, pip et virtualenv:
 
     git clone git@github.com:wellcometrust/wsf-web-scrapper.git
     cd wsf-web-scrapper
+    # Switching into the dev branch if set up is for dev purposes
+    git checkout dev
 
 ### 3. Creating a virtualenv with our dependencies
 
