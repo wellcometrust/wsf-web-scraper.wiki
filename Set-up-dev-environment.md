@@ -22,8 +22,8 @@ Python 3, textract dependencies, pip et virtualenv:
 
 ### 3. Clone the project
 
-    git clone git@github.com:wellcometrust/wsf-web-scrapper.git
-    cd wsf-web-scrapper
+    git clone git@github.com:wellcometrust/wsf-web-scraper.git
+    cd wsf-web-scraper
     # Switching into the dev branch if set up is for dev purposes
     git checkout dev
 
@@ -56,8 +56,8 @@ Python 3, textract dependencies, pip et virtualenv:
 
 ### 2. Clone the project
 
-    git clone git@github.com:wellcometrust/wsf-web-scrapper.git
-    cd wsf-web-scrapper
+    git clone git@github.com:wellcometrust/wsf-web-scraper.git
+    cd wsf-web-scraper
     # Switching into the dev branch if set up is for dev purposes
     git checkout dev
 
