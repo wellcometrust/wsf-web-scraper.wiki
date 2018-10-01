@@ -1,13 +1,7 @@
 ## On Mac OS
 ### 1. Install Brew
 
-First, If you're on Wellcome wifi, you may want to setup your proxies:
-
-    $ export HTTP_PROXY=webcache.wellcomeit.com:8080
-    $ export HTTPS_PROXY=webcache.wellcomeit.com:8080
-
-
-Then run:
+Run:
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
@@ -17,64 +11,43 @@ Then run:
 
 Python 3, textract dependencies, pip et virtualenv:
 
-    brew install python3
-    pip install virtualenv
+    brew install python3, pipenv
+    pip install -U pip
 
 ### 3. Clone the project
 
     git clone git@github.com:wellcometrust/wsf-web-scraper.git
     cd wsf-web-scraper
-    # Switching into the dev branch if set up is for dev purposes
-    git checkout dev
 
 ### 4. Creating a virtualenv with our dependencies
 
-Creating and activating a virtualenv:
+    pipenv install
+    pipenv shell
 
-    virtualenv env -p python3
-    source env/bin/activate
-
-Textract and Scrappy:
-
-    pip install scrapy pdfminer.six pybloom_live requests
-    Or alternatively install from requirements
-    pip install -r requirements.txt
+    brew install libpoppler-cpp-dev, poppler-utils
 
 
 ## On Linux (Ubuntu/Debian)
 ### 1. Install dependencies
 
-First, If you're on Wellcome wifi, you may want to setup your proxies:
-
-    $ export HTTP_PROXY=webcache.wellcomeit.com:8080
-    $ export HTTPS_PROXY=webcache.wellcomeit.com:8080
-
 Python 3, textract dependencies, pip et virtualenv:
 
     sudo apt-get install python3 python3-dev gcc python-pip
-    pip install virtualenv
+    pip install -U pip
 
 ### 2. Clone the project
 
     git clone git@github.com:wellcometrust/wsf-web-scraper.git
     cd wsf-web-scraper
-    # Switching into the dev branch if set up is for dev purposes
-    git checkout dev
 
 ### 3. Creating a virtualenv with our dependencies
 
-Creating and activating a virtualenv:
+    pipenv install
+    pipenv shell
 
-    virtualenv env -p python3
-    source env/bin/activate
-
-Textract and Scrappy:
-
-    pip install scrapy pdfminer.six pybloom_live requests
-    Or alternatively install from requirements
-    pip install -r requirements.txt
+    sudo apt-get install libpoppler-gcc-dev, poppler-utils
 
 
-### More details about Scrapy and PDFMiner installation can be found here:
+### More details about Scrapy installation can be found here:
 * [Scrapy](https://docs.scrapy.org/en/latest/intro/install.html)
-* [PDFMiner](https://euske.github.io/pdfminer/)
+
